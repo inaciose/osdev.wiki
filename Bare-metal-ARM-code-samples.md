@@ -1,6 +1,6 @@
 
 My own code samples
--https://github.com/inaciose/osdev
+- https://github.com/inaciose/osdev
 
 Bare metal ARM code samples that i found on web.
 
