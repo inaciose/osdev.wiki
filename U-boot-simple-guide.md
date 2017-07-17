@@ -43,6 +43,7 @@ If we use image files we must prepare the image file and change the boot.cmd com
 mkimage -A arm -O u-boot -T standalone -C none -a 42000000 -n “Hello World” -d examples/standalone/hello_world.bin examples/standalone/hello_world.img
 
 #copy binary
+
 cp examples/standalone/hello_world.img mnt
 
 vi mnt/boot.cmd
