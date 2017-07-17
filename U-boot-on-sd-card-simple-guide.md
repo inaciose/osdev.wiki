@@ -50,3 +50,9 @@ vi mnt/boot.cmd
 
 fatload mmc 0 0x42000000 hello_world.img
 bootm 0x42000000
+
+...
+
+- http://www.denx.de/wiki/DULG/WebHome
+- http://www.denx.de/wiki/view/DULG/UBootStandalone
+
