@@ -1,17 +1,24 @@
 # u-boot
 git clone git://git.denx.de/u-boot.git u-boot/
+
 cd u-boot
+
 make distclean
+
 make Bananapi_config
+
 make all
 
 # prepare boot partition
 mkfs.vfat /dev/sda1
+
 dd if=/dev/zero of=/dev/sda bs=1k count=1023 seek=1
+
 dd if=u-boot-sunxi-with-spl.bin of=/dev/sda bs=1024 seek=8
 
 # mount boot partition
 mkdir mnt
+
 mount /dev/sda1 mnt
 
 #copy binary
@@ -23,5 +30,7 @@ go 0x42000000
 
 mkimage -C none -A arm -T script -d mnt/boot.cmd mnt/boot.scr
 
+# mount boot partition
 umount mnt
+
 rmdir mnt
