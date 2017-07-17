@@ -1,0 +1,19 @@
+
+Bare metal ARM code samples that i found on web.
+
+### Github
+
+STM32
+- https://github.com/jserv/mini-arm-os
+
+Allwinner
+- https://github.com/dwelch67/allwinner_samples
+- https://github.com/skristiansson/ar100-info
+
+Broadcom
+- https://github.com/dwelch67/raspberrypi
+
+### General
+
+Broadcom
+- http://wiki.osdev.org/ARM_RaspberryPi_Tutorial_C
