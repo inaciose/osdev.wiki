@@ -82,11 +82,12 @@ Linux Kermit&gt; connect
 <strong>Baremetal development process</strong>
 
 Change the code
+
 Make
+
 run u-boot-serial-loader
+
 boot
+
 GOTO Change the code
 
-&nbsp;
-
-Find more on this subject on
