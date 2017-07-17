@@ -91,3 +91,9 @@ boot
 
 GOTO Change the code
 
+
+...
+
+- http://www.denx.de/wiki/DULG/WebHome
+- http://www.denx.de/wiki/view/DULG/UBootStandalone
+
