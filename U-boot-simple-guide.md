@@ -22,6 +22,7 @@ mkdir mnt
 mount /dev/sda1 mnt
 
 #copy binary
+
 cp examples/standalone/hello_world.bin mnt
 
 vi mnt/boot.cmd
