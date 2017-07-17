@@ -25,6 +25,7 @@ mount /dev/sda1 mnt
 cp examples/standalone/hello_world.bin mnt
 
 vi mnt/boot.cmd
+
 fatload mmc 0 0x42000000 hello_world.bin
 go 0x42000000
 
@@ -34,3 +35,16 @@ mkimage -C none -A arm -T script -d mnt/boot.cmd mnt/boot.scr
 umount mnt
 
 rmdir mnt
+
+# using *. img files 
+If we use image files we must prepare the image file and change the boot.cmd command.
+
+mkimage -A arm -O u-boot -T standalone -C none -a 42000000 -n “Hello World” -d examples/standalone/hello_world.bin examples/standalone/hello_world.img
+
+#copy binary
+cp examples/standalone/hello_world.img mnt
+
+vi mnt/boot.cmd
+
+fatload mmc 0 0x42000000 hello_world.img
+bootm 0x42000000
