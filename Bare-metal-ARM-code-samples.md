@@ -14,6 +14,7 @@ Allwinner
 - https://github.com/skristiansson/ar100-info
 
 Broadcom
+- https://github.com/BrianSidebotham/arm-tutorial-rpi
 - https://github.com/dwelch67/raspberrypi
 - https://github.com/brianwiddas/pi-baremetal
 
