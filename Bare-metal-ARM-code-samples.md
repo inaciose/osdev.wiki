@@ -12,6 +12,7 @@ STM32
 Allwinner
 - https://github.com/dwelch67/allwinner_samples
 - https://github.com/skristiansson/ar100-info
+- https://github.com/neokeld/baremetalOS
 
 Broadcom
 - https://github.com/BrianSidebotham/arm-tutorial-rpi
