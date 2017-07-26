@@ -18,6 +18,7 @@ Broadcom
 - https://github.com/BrianSidebotham/arm-tutorial-rpi
 - https://github.com/dwelch67/raspberrypi
 - https://github.com/brianwiddas/pi-baremetal
+- https://github.com/H4104/Os-Raspeberry
 
 ### General
 
